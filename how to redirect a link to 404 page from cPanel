@@ -1,0 +1,7 @@
+#create a .htaccess to that specific folder where you want to show the default 404 page then paste this code to the .htaccess file and save it then check the result
+
+Options -Indexes
+
+RewriteEngine On
+# If someone visits /html/ directly → show 404
+RewriteRule ^$ - [R=404,L]
